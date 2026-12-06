@@ -1,0 +1,9 @@
+# HeatRadar 运行时产物（不进 vault 备份仓库）
+data/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+node_modules/
+.env

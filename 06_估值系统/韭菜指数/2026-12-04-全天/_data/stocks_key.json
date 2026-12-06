@@ -1,0 +1,130 @@
+{
+ "sh600410": {
+  "name": "华胜天成",
+  "price": 27.5,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 114.93
+ },
+ "sh603893": {
+  "name": "瑞芯微",
+  "price": 224.8,
+  "pct": 2.1818182468414307,
+  "high": null,
+  "low": null,
+  "amount": 62.56
+ },
+ "sh600839": {
+  "name": "四川长虹",
+  "price": 8.6,
+  "pct": 9.974424362182617,
+  "high": null,
+  "low": null,
+  "amount": 62.15
+ },
+ "sh600641": {
+  "name": "先导基电",
+  "price": 33.15,
+  "pct": -3.183411121368408,
+  "high": null,
+  "low": null,
+  "amount": 55.87
+ },
+ "sh600895": {
+  "name": "张江高科",
+  "price": 31.42,
+  "pct": 10.014005661010742,
+  "high": null,
+  "low": null,
+  "amount": 40.9
+ },
+ "sz002642": {
+  "name": "荣联科技",
+  "price": 13.77,
+  "pct": 9.285714149475098,
+  "high": null,
+  "low": null,
+  "amount": 40.51
+ },
+ "sz002246": {
+  "name": "北化股份",
+  "price": 24.59,
+  "pct": -0.6063055992126465,
+  "high": null,
+  "low": null,
+  "amount": 34.53
+ },
+ "sz000066": {
+  "name": "中国长城",
+  "price": 14.17,
+  "pct": 10.015527725219727,
+  "high": null,
+  "low": null,
+  "amount": 33.57
+ },
+ "sz002708": {
+  "name": "光洋股份",
+  "price": 27.06,
+  "pct": 2.5,
+  "high": null,
+  "low": null,
+  "amount": 30.71
+ },
+ "sz002086": {
+  "name": "东方海洋",
+  "price": 4.91,
+  "pct": 10.089685440063477,
+  "high": null,
+  "low": null,
+  "amount": 24.99
+ },
+ "sh688262": {
+  "name": "国芯科技",
+  "price": 32.05,
+  "pct": 7.94880485534668,
+  "high": null,
+  "low": null,
+  "amount": 23.52
+ },
+ "sz002432": {
+  "name": "九安医疗",
+  "price": 51.13,
+  "pct": 3.9438910484313965,
+  "high": null,
+  "low": null,
+  "amount": 23.51
+ },
+ "sz002164": {
+  "name": "宁波东力",
+  "price": 23.51,
+  "pct": 1.292546272277832,
+  "high": null,
+  "low": null,
+  "amount": 22.34
+ },
+ "sh603626": {
+  "name": "科森科技",
+  "price": 27.73,
+  "pct": 0.43462514877319336,
+  "high": null,
+  "low": null,
+  "amount": 19.8
+ },
+ "sz000700": {
+  "name": "模塑科技",
+  "price": 15.56,
+  "pct": -3.1133248805999756,
+  "high": null,
+  "low": null,
+  "amount": 19.53
+ },
+ "sz000536": {
+  "name": "华映科技",
+  "price": 3.97,
+  "pct": 9.972298622131348,
+  "high": null,
+  "low": null,
+  "amount": 18.59
+ }
+}

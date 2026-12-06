@@ -1,0 +1,77 @@
+[
+ {
+  "key": "market_heat",
+  "name": "市场热度",
+  "score": 42,
+  "color": "#2e9c82",
+  "label": "偏冷",
+  "inputs": {
+   "amount_today": 1556524184720.48,
+   "amount_avg20": 1593690867734.369,
+   "volume_ratio_pct": 97.7,
+   "up_ratio": 0.1466
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "discussion",
+  "name": "讨论热度",
+  "score": 52,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {
+   "amount_today": 1556524184720.48,
+   "amount_prev": 1628487561385.6099,
+   "chg_pct": -4.4
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "money_effect",
+  "name": "赚钱效应",
+  "score": 30,
+  "color": "#2e9c82",
+  "label": "偏冷",
+  "inputs": {
+   "up_ratio": 0.1466,
+   "zt_count": 39,
+   "zt_mean20": 53.43,
+   "zt_multiple": 0.73,
+   "max_board": 4
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "fear_greed",
+  "name": "恐贪情绪",
+  "score": 66,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {
+   "zt_count": 39,
+   "zb_count": 25,
+   "seal_rate_pct": 60.9,
+   "blast_rate_pct": 39.1,
+   "max_board": 4
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "risk_appetite",
+  "name": "风险偏好",
+  "score": 14,
+  "color": "#0a8f5b",
+  "label": "冰冷",
+  "inputs": {
+   "attack_avg_pct": -2.3,
+   "defense_avg_pct": -0.4,
+   "diff_pct": -1.9
+  },
+  "degraded": false,
+  "note": "组涨幅为复核口径"
+ }
+]

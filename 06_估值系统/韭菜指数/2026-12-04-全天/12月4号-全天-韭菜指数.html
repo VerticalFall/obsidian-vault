@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>韭菜指数 · 2026.12.4 全天 · 多空拉锯·涨停37家·开发区最强</title>
+<style>
+:root{--ink:#0d1117;--paper:#f7f4ec;--paper2:#efe9dc;--line:#d8cfbb;--soft:#6b6457;--bull:#c0392b;--bull-bg:#fbeae7;--bear:#0a8f5b;--bear-bg:#e6f4ec;--warn:#b8860b;--accent:#1f4e79;--hl:#ff7a00;--hl-bg:#fff0b3;--fun:#e74c3c;--fun-bg:#fdecea;--ice:#4a90d9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.75}
+.wrap{max-width:1160px;margin:0 auto;padding:0 26px 60px}
+.hero{padding:42px 0 22px;border-bottom:2px solid var(--ink)}
+.kicker{font-size:13px;letter-spacing:4px;color:var(--accent);font-weight:700}
+.hero h1{font-size:24px;font-weight:800;line-height:1.5;margin:12px 0 8px}
+.hero h1 em{font-style:normal;color:var(--fun);border-bottom:3px solid var(--fun)}
+.hero .meta{font-size:12.5px;color:var(--soft);line-height:1.7}
+.type-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:var(--accent);color:#fff;margin-right:8px}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.badge{font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.badge.w{color:var(--bull);border-color:#eccac4}.badge.g{color:var(--bear);border-color:#bfe0cd}
+.badge.hl-badge{color:var(--hl);border-color:var(--hl);background:var(--hl-bg)}
+.badge.fun-badge{color:var(--fun);border-color:#e74c3c;background:var(--fun-bg)}
+.lead{font-size:14.5px;line-height:1.95;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.lead b{color:var(--fun)}
+.eyebrow{display:flex;align-items:center;gap:10px;margin:30px 0 12px}
+.eyebrow .num{font-size:13px;font-weight:800;color:#fff;background:var(--ink);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.eyebrow .label{font-size:13px;letter-spacing:1px;color:var(--accent);font-weight:700}
+.sec-title{font-size:21px;font-weight:800;margin-bottom:12px}
+.sec-desc{font-size:12.5px;color:var(--soft);margin-bottom:10px}
+.thermo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 16px 18px}
+.thermo{text-align:center;display:flex;flex-direction:column;align-items:center}
+.thermo svg{width:74px;height:180px;display:block}
+.thermo .t-name{font-size:13px;font-weight:800;margin-top:6px}
+.thermo .t-val{font-size:22px;font-weight:800;line-height:1.1;margin-top:2px}
+.thermo .t-cmp{font-size:10.5px;font-weight:800;margin-top:3px;padding:1px 8px;border-radius:4px;background:var(--bull-bg);color:var(--bull);border:1px solid #eccac4;white-space:nowrap}
+.thermo .t-cmp.dn{background:var(--bear-bg);color:var(--bear);border-color:#bfe0cd}
+.thermo .t-cmp .prev{color:var(--soft);font-weight:600}
+.thermo .t-desc{font-size:11px;color:var(--soft);margin-top:4px;line-height:1.5;padding:0 4px}
+.thermo-note{font-size:12.5px;color:var(--soft);margin-top:12px;text-align:center;line-height:1.8}
+.rank-card{display:grid;grid-template-columns:44px 1fr 96px;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 18px;margin:6px 0}
+.rank-card.top1{border:2px solid var(--fun);box-shadow:3px 3px 0 var(--fun)}
+.rank-card.top2{border:2px solid var(--hl);box-shadow:3px 3px 0 var(--hl)}
+.rank-card.top3{border:2px solid var(--accent);box-shadow:3px 3px 0 var(--accent)}
+.rank-num{font-size:24px;font-weight:800;text-align:center}
+.rank-num.r1{color:var(--fun)}.rank-num.r2{color:var(--hl)}.rank-num.r3{color:var(--accent)}
+.rank-info .name{font-size:14px;font-weight:800;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.rank-info .desc{font-size:12px;color:var(--soft);margin-top:2px;line-height:1.65}
+.rank-score{text-align:center}
+.rank-score .big{font-size:25px;font-weight:800;line-height:1}
+.rank-score .unit{font-size:10px;color:var(--soft);font-weight:600}
+.chg{font-size:11px;font-weight:700;padding:2px 6px;border-radius:3px}
+.chg-up{color:var(--bull);background:var(--bull-bg)}.chg-dn{color:var(--bear);background:var(--bear-bg)}
+.tag{font-size:10px;font-weight:700;padding:1px 7px;border-radius:4px;background:var(--paper2);border:1px solid var(--line);color:var(--ink)}
+.deep-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.deep-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 18px;position:relative;overflow:hidden}
+.deep-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px}
+.deep-card.c1::before{background:#e74c3c}.deep-card.c2::before{background:#0a8f5b}
+.deep-card.c3::before{background:#ff7a00}.deep-card.c4::before{background:#d9a500}
+.deep-card.c5::before{background:#1f4e79}.deep-card.c6::before{background:#7a3fa0}
+.dc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;gap:6px}
+.dc-name{font-size:15px;font-weight:800;display:flex;align-items:center;gap:5px}
+.dc-tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:4px;background:var(--paper2);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
+.dc-bignum{font-size:30px;font-weight:800;line-height:1.15;margin:3px 0}
+.dc-bignum .unit{font-size:13px;color:var(--soft);font-weight:600;margin-left:2px}
+.dc-data{font-size:12.5px;line-height:1.8;margin:5px 0}
+.dc-data .row{margin:1px 0}
+.dc-data .row b{font-weight:800;margin-right:3px}
+.dc-l1strip{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:7px 0 5px}
+.dc-l1{display:flex;flex-direction:column;align-items:center;padding:5px 2px;border-radius:5px;border:1.5px solid;font-size:10px;line-height:1.3}
+.dc-l1 .pct{font-size:13px;font-weight:800;display:block;margin-bottom:1px}
+.dc-l1.l1{background:#fdecea;border-color:#e74c3c;color:#c0392b}
+.dc-l1.l2{background:#fff0b3;border-color:#ff7a00;color:#b85c00}
+.dc-l1.l3{background:#e8f0fa;border-color:#4a90d9;color:#1f4e79}
+.dc-l1.l4{background:#e6f4ec;border-color:#0a8f5b;color:#0a6e44}
+.dc-l1.l5{background:#f0ebe0;border-color:#8a8272;color:#5a5246}
+.dc-ding{font-size:12px;color:var(--accent);font-weight:600;margin-top:5px;line-height:1.7;padding:6px 9px;background:var(--paper2);border-radius:5px}
+.det-box{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px 24px;margin:12px 0;box-shadow:4px 4px 0 var(--ink)}
+.det-box .det-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.det-box .det-head .dn{font-size:15px;font-weight:800}
+.det-box .det-head .dt{font-size:11px;font-weight:800;padding:3px 10px;border-radius:4px;background:var(--ink);color:var(--paper)}
+.det-kicker{font-size:13px;color:var(--soft);margin-bottom:12px;line-height:1.8}
+.det-verdict{font-size:14px;font-weight:700;line-height:1.9;background:var(--hl-bg);border:1px dashed var(--hl);border-radius:8px;padding:10px 14px;margin-top:12px}
+.det-verdict b{color:var(--fun)}
+.fund-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:12px 0}
+.fund-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
+.fund-col{border-radius:10px;padding:12px 16px}
+.fund-col.in{background:var(--bear-bg);border:1px solid #bfe0cd}
+.fund-col.out{background:var(--bull-bg);border:1px solid #eccac4}
+.fund-col .fh{font-size:13px;font-weight:800;margin-bottom:6px}
+.fund-col.in .fh{color:var(--bear)}.fund-col.out .fh{color:var(--bull)}
+.fund-row{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:4px 0;border-bottom:1px dashed rgba(0,0,0,.08)}
+.fund-row:last-child{border-bottom:none}
+.fund-row .fn{font-weight:600}.fund-row .fv{font-weight:800;white-space:nowrap}
+.fund-col.in .fv{color:var(--bear)}.fund-col.out .fv{color:var(--bull)}
+.fund-note{font-size:12.5px;color:var(--soft);margin-top:10px;line-height:1.85}
+.fund-note b{color:var(--fun)}
+.pre-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0}
+.pre-item{padding:9px 14px;margin:6px 0;border-left:4px solid var(--accent);background:var(--paper);border-radius:0 8px 8px 0;font-size:13px;line-height:1.75}
+.pre-item b{color:var(--fun)}
+.conf-item{padding:9px 14px;margin:6px 0;border-left:4px solid var(--fun);background:#fff;border:1px solid var(--line);border-radius:0 8px 8px 0;font-size:13px;line-height:1.75}
+.conf-item b{color:var(--fun)}
+.etf-verdict{display:flex;gap:16px;align-items:center;background:#fff;border:2px solid var(--hl);border-radius:12px;padding:16px 20px;margin:12px 0}
+.etf-verdict .stamp{flex-shrink:0;text-align:center;background:var(--hl-bg);border:2px solid var(--hl);border-radius:10px;padding:10px 16px}
+.etf-verdict .stamp .big{font-size:20px;font-weight:800;color:var(--hl);line-height:1.3}
+.etf-verdict .stamp .sub{font-size:11px;color:var(--soft);font-weight:600}
+.etf-verdict .why{font-size:12.5px;line-height:1.85}
+.etf-verdict .why b{color:var(--fun)}
+.timeline-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px;font-size:12.5px}
+.timeline-table th{background:#efe9dc;color:var(--accent);font-size:11.5px;font-weight:800;padding:9px 8px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.timeline-table td{padding:9px 8px;text-align:center;border-bottom:1px dashed rgba(0,0,0,.07);line-height:1.6}
+.timeline-table tr:last-child td{border-bottom:none}
+.timeline-table td:first-child{text-align:left;padding-left:14px;font-weight:800;white-space:nowrap}
+.disc{font-size:11.5px;color:var(--soft);margin-top:22px;padding:12px;background:#fff;border:1px dashed var(--line);border-radius:10px;line-height:1.75}
+.footer{margin-top:28px;padding-top:16px;border-top:2px solid var(--ink);font-size:12px;color:var(--soft);text-align:center;line-height:1.9}
+.up-t{color:var(--bull);font-weight:700}.dn-t{color:var(--bear);font-weight:700}
+@media(max-width:760px){
+  .wrap{padding:0 15px 46px}.hero h1{font-size:20px}
+  .thermo-grid{grid-template-columns:repeat(2,1fr);gap:10px 6px}
+  .fund-cols{grid-template-columns:1fr}
+  .deep-grid{grid-template-columns:1fr}
+  .rank-card{grid-template-columns:34px 1fr 72px;gap:8px;padding:10px 12px}
+  .two-col{grid-template-columns:1fr}
+}
+
+/* ---- 追加：来自 legacy build_report.py（l5 分布条 / 验证表 / 资金双栏配色） ---- */
+.fund-col.in{background:var(--bull-bg);border-color:#eccac4}
+.fund-col.in .fh,.fund-col.in .fv{color:var(--bull)}
+.fund-col.out{background:var(--bear-bg);border-color:#bfe0cd}
+.fund-col.out .fh,.fund-col.out .fv{color:var(--bear)}
+.verify-t{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:10px 0;font-size:12.5px}
+.verify-t th{background:var(--paper2);color:var(--accent);font-size:11.5px;font-weight:800;padding:7px 8px;border-bottom:1px solid var(--line);text-align:center}
+.verify-t td{padding:7px 8px;border-bottom:1px dashed rgba(0,0,0,.07);text-align:center;line-height:1.55}
+.verify-t td:first-child{text-align:left;font-weight:700}
+.verify-t tr:last-child td{border-bottom:none}
+.l5-t{width:100%;border-collapse:collapse;font-size:12.5px;min-width:660px;margin:10px 0 2px}
+.l5-t th{padding:7px 6px;text-align:center;font-weight:700;font-size:11.5px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.l5-t th:first-child{text-align:left}
+.l5-t td{padding:7px 6px;text-align:center;font-weight:700;font-size:13px;border-top:1px solid var(--line);white-space:nowrap}
+.l5-t td.name{text-align:left;font-size:12.5px;font-weight:700;white-space:nowrap}
+.l5-t td.c-l1{color:#c0392b}.l5-t td.c-l2{color:#b85c00}.l5-t td.c-l3{color:#1f4e79}.l5-t td.c-l4{color:#0a6e44}.l5-t td.c-l5{color:#5a5246}
+.l5-bar{height:10px;border-radius:5px;overflow:hidden;display:flex;min-width:180px}
+.l5-bar i{display:block;height:100%}
+.l5-bar .b1{background:#e74c3c}.l5-bar .b2{background:#ff7a00}.l5-bar .b3{background:#4a90d9}.l5-bar .b4{background:#0a8f5b}.l5-bar .b5{background:#8a8272}
+.l5-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:11.5px;color:var(--soft);line-height:1.6}
+.l5-legend span b{font-weight:800}
+.l5-legend .d1{color:#c0392b}.l5-legend .d2{color:#b85c00}.l5-legend .d3{color:#1f4e79}.l5-legend .d4{color:#0a6e44}.l5-legend .d5{color:#5a5246}
+</style>
+</head>
+<body>
+<!--
+  ══════════════════════════════════════════════════════════════
+  韭菜指数 v4.0 · 全天版模板（原版格式精简版，1160px 宽屏双列版式）
+  本模板 = 2026.10.16 精简版原样（6017字→4806字），每期保留全部结构、只替换数据。
+  
+  ⛔ 结构不可砍清单（砍字只砍论述，永远不砍结构）：
+  1. TOP10 十张完整卡片
+  2. 深吃瓜六张双列彩条卡 + L1~L5 五级分布条（五色块各带pct）
+  3. 韭菜浓度普查表（含分布条形图+图例+侦探结论）
+  4. 国家队资金动向：etf-verdict 四条证据 + 16只ETF对账表 + SVG条形图 + 四维验证表
+  5. 尾盘时间轴 + 资金双栏 + 核心矛盾 + 三情景预判 + 免责
+  
+  ✂️ 砍字优先级（超4500字时）：
+  ① disc口径段（只留4段：口径/ETF口径/L1-L5/免责）
+  ② TOP10 desc ≤80字（砍罗列，保金句）
+  ③ 深吃瓜 dc-data 每行 ≤40字；断症保留灵魂（≤100字，带情绪带金句）
+  ④ det-verdict ≤130字
+  ⑤ 数据结构、数字、L1-L5、环比标签永远不砍
+  
+  📐 关键换算：
+  · 温度计水银柱：viewBox 70×200，管底y=150，柱高=分数×1.22，柱y=150-柱高
+    · 例：45分→高55,y95（四舍五入即可） 78分→高95,y55
+    · 色阶：红(85+){fun红} / 橙(70-84)#ff7a00 / 黄(45-69)#e8c34a / 青绿(30-44)#3aa88f / 绿(<30)#0a8f5b
+  · ETF SVG条形图：每1x=60px宽，条形起x=150，2x线=270，5x线=450
+  · 分数打分按 references/scoring-v4.md 锚点复算
+  
+  🔄 每期流程：复制本模板 → 通达信采集 → 替换全部数据 → 自检字数(≤4500) → 出PNG
+  ══════════════════════════════════════════════════════════════
+-->
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker"><span class="type-tag">韭菜指数</span> 散户吃瓜指数 · Retail Watcher · 2026.12.4 全天收盘（周五）</div>
+  <h1><em>多空拉锯</em>：上证指数 -1.24% 报 3618.689，创业板指 -4.48% 领跌，<br>涨停 37 家、跌停 57 家，最强 开发区+4.84%、最弱 玻璃行业-5.74%。</h1>
+  <div class="meta">
+版本：韭菜指数 TOP10 · 全天收盘 15:00 · 环比参考：2026.12.3 全天；温度计环比基准：上一期读数<br>数据来源：新浪行情/东财涨停池/乐咕涨跌家数 + ETF日K + 公开讨论（v4.0 · 规则引擎版）  </div>
+  <div class="badge-row">
+    <span class="badge w">📉 上证指数 -1.24% 报 3618.689 · 深证成指 -3.03% 报 10701.06 · 创业板指 -4.48% 报 2354.088 · 科创50 -1.60% 报 1361.084</span>
+    <span class="badge w">📊 量能 — · 较昨放0亿 · 为20日均量的 0.0%</span>
+    <span class="badge w">🌱 449 涨 / 4750 跌（8.6%）· 涨停 37 · 炸板 27 · 跌停 57 · 最高3板</span>
+    <span class="badge hl-badge">🔥 最强：📊 开发区 +4.84%</span>
+    <span class="badge g">🧊 最弱：📊 玻璃行业 -5.74%</span>
+    <span class="badge g">🏛 ETF：16只合计949亿 · 最大放量 2.72x</span>
+  </div>
+  <div class="lead">
+    <b>一句话看懂：</b>指数普跌、个股极弱，涨停 37 家却伴随跌停 57 家，市场处在多空拉锯的偏空一侧。<br>上涨家数占比仅 8.6%，深证成指 -3.03%、创业板指 -4.48%，开发区 +4.84% 是少数红盘，玻璃行业 -5.74% 垫底；五温度计读作 50/33/50/63/10，风险偏好仅 10。
+  </div>
+</header>
+
+
+<!-- ① 温度计 -->
+<div class="eyebrow"><span class="num">🌡</span><span class="label">市场体温计 · 2026.12.4 全天收盘 · 环比 2026.12.3 全天</span></div>
+<div class="thermo-grid">
+  <div class="thermo">
+    <svg viewBox="0 0 70 200" aria-label="市场热度50度">
+      <line x1="46" y1="26" x2="52" y2="26" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="89" x2="52" y2="89" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="152" x2="52" y2="152" stroke="#b5ab96" stroke-width="1.5"/>
+      <text x="56" y="30" font-size="9" fill="#8a8272">100</text>
+      <text x="56" y="93" font-size="9" fill="#8a8272">50</text>
+      <text x="56" y="156" font-size="9" fill="#8a8272">0</text>
+      <rect x="26" y="22" width="14" height="128" rx="7" fill="#f5f0e6" stroke="#9a9180" stroke-width="2"/>
+      <rect x="28" y="86" width="10" height="64" rx="5" fill="#c8a415"/>
+      <circle cx="33" cy="86" r="5" fill="#c8a415"/>
+    </svg>
+    <div class="t-name">市场热度</div>
+    <div class="t-val" style="color:#c8a415">50°</div>
+    <div class="t-desc">量比0%·上涨9%</div>
+  </div>
+  <div class="thermo">
+    <svg viewBox="0 0 70 200" aria-label="赚钱效应33度">
+      <line x1="46" y1="26" x2="52" y2="26" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="89" x2="52" y2="89" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="152" x2="52" y2="152" stroke="#b5ab96" stroke-width="1.5"/>
+      <text x="56" y="30" font-size="9" fill="#8a8272">100</text>
+      <text x="56" y="93" font-size="9" fill="#8a8272">50</text>
+      <text x="56" y="156" font-size="9" fill="#8a8272">0</text>
+      <rect x="26" y="22" width="14" height="128" rx="7" fill="#f5f0e6" stroke="#9a9180" stroke-width="2"/>
+      <rect x="28" y="108" width="10" height="42" rx="5" fill="#2e9c82"/>
+      <circle cx="33" cy="108" r="5" fill="#2e9c82"/>
+    </svg>
+    <div class="t-name">赚钱效应</div>
+    <div class="t-val" style="color:#2e9c82">33°</div>
+    <div class="t-desc">37涨停·3板</div>
+  </div>
+  <div class="thermo">
+    <svg viewBox="0 0 70 200" aria-label="讨论热度50度">
+      <line x1="46" y1="26" x2="52" y2="26" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="89" x2="52" y2="89" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="152" x2="52" y2="152" stroke="#b5ab96" stroke-width="1.5"/>
+      <text x="56" y="30" font-size="9" fill="#8a8272">100</text>
+      <text x="56" y="93" font-size="9" fill="#8a8272">50</text>
+      <text x="56" y="156" font-size="9" fill="#8a8272">0</text>
+      <rect x="26" y="22" width="14" height="128" rx="7" fill="#f5f0e6" stroke="#9a9180" stroke-width="2"/>
+      <rect x="28" y="86" width="10" height="64" rx="5" fill="#c8a415"/>
+      <circle cx="33" cy="86" r="5" fill="#c8a415"/>
+    </svg>
+    <div class="t-name">讨论热度</div>
+    <div class="t-val" style="color:#c8a415">50°</div>
+    <div class="t-desc">成交额环比+0.0%</div>
+  </div>
+  <div class="thermo">
+    <svg viewBox="0 0 70 200" aria-label="恐贪情绪63度">
+      <line x1="46" y1="26" x2="52" y2="26" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="89" x2="52" y2="89" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="152" x2="52" y2="152" stroke="#b5ab96" stroke-width="1.5"/>
+      <text x="56" y="30" font-size="9" fill="#8a8272">100</text>
+      <text x="56" y="93" font-size="9" fill="#8a8272">50</text>
+      <text x="56" y="156" font-size="9" fill="#8a8272">0</text>
+      <rect x="26" y="22" width="14" height="128" rx="7" fill="#f5f0e6" stroke="#9a9180" stroke-width="2"/>
+      <rect x="28" y="69" width="10" height="81" rx="5" fill="#c8a415"/>
+      <circle cx="33" cy="69" r="5" fill="#c8a415"/>
+    </svg>
+    <div class="t-name">恐贪情绪</div>
+    <div class="t-val" style="color:#c8a415">63°</div>
+    <div class="t-desc">封板率58%·炸板27家</div>
+  </div>
+  <div class="thermo">
+    <svg viewBox="0 0 70 200" aria-label="风险偏好10度">
+      <line x1="46" y1="26" x2="52" y2="26" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="89" x2="52" y2="89" stroke="#b5ab96" stroke-width="1.5"/>
+      <line x1="46" y1="152" x2="52" y2="152" stroke="#b5ab96" stroke-width="1.5"/>
+      <text x="56" y="30" font-size="9" fill="#8a8272">100</text>
+      <text x="56" y="93" font-size="9" fill="#8a8272">50</text>
+      <text x="56" y="156" font-size="9" fill="#8a8272">0</text>
+      <rect x="26" y="22" width="14" height="128" rx="7" fill="#f5f0e6" stroke="#9a9180" stroke-width="2"/>
+      <rect x="28" y="137" width="10" height="13" rx="5" fill="#0a8f5b"/>
+      <circle cx="33" cy="137" r="5" fill="#0a8f5b"/>
+    </svg>
+    <div class="t-name">风险偏好</div>
+    <div class="t-val" style="color:#0a8f5b">10°</div>
+    <div class="t-desc">进攻-2.4145% vs 防御0.62825%</div>
+  </div>
+</div>
+<div class="thermo-note">五支温度计按 scoring-v4 锚点复算；上期分数缺失，环比暂缺。降级项：EM 失败，回退新浪（可能缺成交额）；EM 失败，回退新浪（可能缺成交额）；EM 失败，回退新浪（可能缺成交额）。</div>
+
+
+<!-- ② TOP10 -->
+<div class="eyebrow"><span class="num">🔥</span><span class="label">散户围观榜 TOP10 · 今天大家在聊什么</span></div>
+<h2 class="sec-title">围观榜：跌幅居前，开发区逆势冒头</h2>
+<div class="sec-desc">榜单里多数飘绿，开发区+4.84%逆势红盘；成交额与涨停家数一并列出。</div>
+<div class="rank-card top1">
+  <div class="rank-num r1">1</div>
+  <div class="rank-info">
+    <div class="name">⚗️ 化工行业 <span class="tag">-5.59%</span></div>
+    <div class="desc">化工行业 -5.59%，602亿成交却无一家涨停，弱势写满脸。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">99</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card top2">
+  <div class="rank-num r2">2</div>
+  <div class="rank-info">
+    <div class="name">📊 次新股 <span class="tag">-5.33%</span></div>
+    <div class="desc">次新股 -5.33%，668亿资金进出，涨停颗粒无收。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">96</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card top3">
+  <div class="rank-num r3">3</div>
+  <div class="rank-info">
+    <div class="name">📊 玻璃行业 <span class="tag">-5.74%</span></div>
+    <div class="desc">玻璃行业 -5.74% 领跌全场，96亿成交，涨停为零。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">93</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">4</div>
+  <div class="rank-info">
+    <div class="name">🥇 有色金属 <span class="tag">-5.23%</span></div>
+    <div class="desc">有色金属 -5.23%，485亿成交未见涨停，情绪偏冷。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">90</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">5</div>
+  <div class="rank-info">
+    <div class="name">⚙️ 机械行业 <span class="tag">-4.46%</span></div>
+    <div class="desc">机械行业 -4.46%，863亿成交，涨停挂零。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">87</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">6</div>
+  <div class="rank-info">
+    <div class="name">📊 塑料制品 <span class="tag">-4.57%</span></div>
+    <div class="desc">塑料制品 -4.57%，59亿成交仅1家涨停、最高2板。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">84</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">7</div>
+  <div class="rank-info">
+    <div class="name">📊 化纤行业 <span class="tag">-4.91%</span></div>
+    <div class="desc">化纤行业 -4.91%，74亿成交无涨停，弱势跟随。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">81</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">8</div>
+  <div class="rank-info">
+    <div class="name">📊 开发区 <span class="tag">+4.84%</span></div>
+    <div class="desc">开发区 +4.84%，60亿成交却无涨停，逆势红盘显眼。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#c0392b">78</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">9</div>
+  <div class="rank-info">
+    <div class="name">🏠 房地产 <span class="tag">-3.87%</span></div>
+    <div class="desc">房地产 -3.87%，199亿成交仅1家涨停。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">75</div><div class="unit">讨论度</div></div>
+</div>
+<div class="rank-card">
+  <div class="rank-num">10</div>
+  <div class="rank-info">
+    <div class="name">💾 电子器件 <span class="tag">-3.87%</span></div>
+    <div class="desc">电子器件 -3.87%，1399亿成交居前，涨停为零。</div>
+  </div>
+  <div class="rank-score"><div class="big" style="color:#0a8f5b">72</div><div class="unit">讨论度</div></div>
+</div>
+
+<!-- ③ 深吃瓜 -->
+<div class="eyebrow"><span class="num">2</span><span class="label">前六大板块深吃瓜（含 L1~L5 散户分级）</span></div>
+<h2 class="sec-title">每张卡片：核心数据 + 散户五级 + 一句话断症</h2>
+<div class="deep-grid">
+  <div class="deep-card c1">
+    <div class="dc-top"><span class="dc-name">⚗️ 化工行业</span><span class="dc-tag">⚗️ -5.59%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-5.59%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-5.59%·成交602亿</div>
+      <div class="row"><b>涨停：</b>无涨停</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">30%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">30%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">24%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">12%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">4%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">化工行业 -5.59%、成交602亿，涨停为零；五档30/30/24/12/4，跌幅与成交一起把弱势写在盘面上。</div>
+  </div>
+  <div class="deep-card c2">
+    <div class="dc-top"><span class="dc-name">📊 次新股</span><span class="dc-tag">📊 -5.33%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-5.33%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-5.33%·成交668亿</div>
+      <div class="row"><b>涨停：</b>无涨停</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">28%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">28%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">26%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">14%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">4%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">次新股 -5.33%、成交668亿，无涨停；五档28/28/26/14/4，热钱退得比来得快。</div>
+  </div>
+  <div class="deep-card c3">
+    <div class="dc-top"><span class="dc-name">📊 玻璃行业</span><span class="dc-tag">📊 -5.74%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-5.74%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-5.74%·成交96亿</div>
+      <div class="row"><b>涨停：</b>无涨停</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">22%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">28%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">30%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">15%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">5%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">玻璃行业 -5.74%、成交96亿，无涨停；五档22/28/30/15/5，领跌者没有还手之力。</div>
+  </div>
+  <div class="deep-card c4">
+    <div class="dc-top"><span class="dc-name">🥇 有色金属</span><span class="dc-tag">🥇 -5.23%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-5.23%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-5.23%·成交485亿</div>
+      <div class="row"><b>涨停：</b>无涨停</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">18%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">26%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">32%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">18%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">6%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">有色金属 -5.23%、成交485亿，无涨停；五档18/26/32/18/6，资源股也没接住情绪。</div>
+  </div>
+  <div class="deep-card c5">
+    <div class="dc-top"><span class="dc-name">⚙️ 机械行业</span><span class="dc-tag">⚙️ -4.46%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-4.46%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-4.46%·成交863亿</div>
+      <div class="row"><b>涨停：</b>无涨停</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">15%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">24%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">32%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">22%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">7%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">机械行业 -4.46%、成交863亿，无涨停；五档15/24/32/22/7，大成交没有换来大反弹。</div>
+  </div>
+  <div class="deep-card c6">
+    <div class="dc-top"><span class="dc-name">📊 塑料制品</span><span class="dc-tag">📊 -4.57%</span></div>
+    <div class="dc-bignum" style="color:#0a8f5b">-4.57%<span class="unit">当日涨跌</span></div>
+    <div class="dc-data">
+      <div class="row"><b>盘面：</b>-4.57%·成交59亿</div>
+      <div class="row"><b>涨停：</b>1家·最高2板</div>
+    </div>
+    <div class="dc-l1strip">
+      <div class="dc-l1 l1"><span class="pct">6%</span>L1 🥬</div>
+      <div class="dc-l1 l2"><span class="pct">10%</span>L2 🐣</div>
+      <div class="dc-l1 l3"><span class="pct">24%</span>L3 🧭</div>
+      <div class="dc-l1 l4"><span class="pct">38%</span>L4 📈</div>
+      <div class="dc-l1 l5"><span class="pct">22%</span>L5 🏛</div>
+    </div>
+    <div class="dc-ding">塑料制品 -4.57%、成交59亿，1家涨停、最高2板；五档6/10/24/38/22，局部火星难暖全场。</div>
+  </div>
+</div>
+
+<!-- 韭菜浓度普查 -->
+<div class="eyebrow"><span class="num">🔍</span><span class="label">韭菜浓度普查 · 谁最菜？</span></div>
+<h2 class="sec-title">故事浓度与避险阵地的分野</h2>
+<div class="det-box">
+  <div class="det-head"><span class="dt">大V解剖</span><span class="dn">样本普查：化工60家、次新股56家、玻璃50家、有色44家、机械39家、塑料16家。</span></div>
+  <div class="det-kicker">跌声一片里，样本家数不等于多头力量；化工60家、次新56家、玻璃50家排在前列，却都没能贡献涨停。</div>
+  <div style="overflow-x:auto">
+  <table class="l5-t">
+    <thead>
+      <tr><th style="text-align:left">板块</th><th>L1 纯韭菜</th><th>L2 嫩韭菜</th><th>L3 路人</th><th>L4 老手</th><th>L5 机构</th><th>L1+L2 韭菜占比</th><th>韭菜构成条</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="name">⚗️ 化工行业</td>
+        <td class="c-l1">30%</td>
+        <td class="c-l2">30%</td>
+        <td class="c-l3">24%</td>
+        <td class="c-l4">12%</td>
+        <td class="c-l5">4%</td>
+        <td style="color:#c0392b;font-size:14px">60%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:30%"></i><i class="b2" style="width:30%"></i><i class="b3" style="width:24%"></i><i class="b4" style="width:12%"></i><i class="b5" style="width:4%"></i></div></td>
+      </tr>
+      <tr>
+        <td class="name">📊 次新股</td>
+        <td class="c-l1">28%</td>
+        <td class="c-l2">28%</td>
+        <td class="c-l3">26%</td>
+        <td class="c-l4">14%</td>
+        <td class="c-l5">4%</td>
+        <td style="color:#c0392b;font-size:14px">56%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:28%"></i><i class="b2" style="width:28%"></i><i class="b3" style="width:26%"></i><i class="b4" style="width:14%"></i><i class="b5" style="width:4%"></i></div></td>
+      </tr>
+      <tr>
+        <td class="name">📊 玻璃行业</td>
+        <td class="c-l1">22%</td>
+        <td class="c-l2">28%</td>
+        <td class="c-l3">30%</td>
+        <td class="c-l4">15%</td>
+        <td class="c-l5">5%</td>
+        <td style="color:#c0392b;font-size:14px">50%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:22%"></i><i class="b2" style="width:28%"></i><i class="b3" style="width:30%"></i><i class="b4" style="width:15%"></i><i class="b5" style="width:5%"></i></div></td>
+      </tr>
+      <tr>
+        <td class="name">🥇 有色金属</td>
+        <td class="c-l1">18%</td>
+        <td class="c-l2">26%</td>
+        <td class="c-l3">32%</td>
+        <td class="c-l4">18%</td>
+        <td class="c-l5">6%</td>
+        <td style="color:#1f4e79;font-size:14px">44%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:18%"></i><i class="b2" style="width:26%"></i><i class="b3" style="width:32%"></i><i class="b4" style="width:18%"></i><i class="b5" style="width:6%"></i></div></td>
+      </tr>
+      <tr>
+        <td class="name">⚙️ 机械行业</td>
+        <td class="c-l1">15%</td>
+        <td class="c-l2">24%</td>
+        <td class="c-l3">32%</td>
+        <td class="c-l4">22%</td>
+        <td class="c-l5">7%</td>
+        <td style="color:#1f4e79;font-size:14px">39%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:15%"></i><i class="b2" style="width:24%"></i><i class="b3" style="width:32%"></i><i class="b4" style="width:22%"></i><i class="b5" style="width:7%"></i></div></td>
+      </tr>
+      <tr>
+        <td class="name">📊 塑料制品</td>
+        <td class="c-l1">6%</td>
+        <td class="c-l2">10%</td>
+        <td class="c-l3">24%</td>
+        <td class="c-l4">38%</td>
+        <td class="c-l5">22%</td>
+        <td style="color:#0a6e44;font-size:14px">16%</td>
+        <td><div class="l5-bar"><i class="b1" style="width:6%"></i><i class="b2" style="width:10%"></i><i class="b3" style="width:24%"></i><i class="b4" style="width:38%"></i><i class="b5" style="width:22%"></i></div></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="l5-legend">
+    <span class="d1"><b>L1 纯韭菜</b> 刚开户/追涨杀跌</span>
+    <span class="d2"><b>L2 嫩韭菜</b> 懂概念/不会卖</span>
+    <span class="d3"><b>L3 路人</b> 看热闹/轻仓</span>
+    <span class="d4"><b>L4 老手</b> 有体系/会止损</span>
+    <span class="d5"><b>L5 机构</b> 专业/大资金</span>
+  </div>
+  <div class="det-verdict">侦探结论：浓度只描述人群，不预测涨跌——故事越新散户越浓，机构越集中越像阵地战。（本期为估算分布，不作为情绪结论。）</div>
+</div>
+
+<!-- ④ 国家队 -->
+<div class="eyebrow"><span class="num">4</span><span class="label">国家队资金动向 · ETF大搜查 · 16只全网格对账：今天到底来没来？</span></div>
+<h2 class="sec-title">答案：局部放量——最大 2.72x，300 宽基平均 1.25x</h2>
+<div class="etf-verdict">
+  <div class="stamp"><div class="big">局部放量</div><div class="sub">个别ETF异动</div></div>
+  <div class="why">
+    16只ETF合计949亿，整体呈局部放量。<br>300ETF易方达2.72x，放量下跌·接飞刀。<br>科创50ETF易2.25x、300ETF华泰1.92x，同为放量下跌。<br>酒ETF 1.87x明显放量，创业板ETF 1.33x温和放量。
+  </div>
+</div>
+<div class="det-box">
+  <div class="det-head"><span class="dt">资金侦探</span><span class="dn"><b>16只ETF放量倍数对账：宽基10只+行业6只</b></span></div>
+  <div class="det-kicker">今日成交 ÷ 昨日成交、今日成交 ÷ 近14个交易日日均成交（ETF 日K收盘口径，单位亿元）。</div>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 4px;background:#fff">
+    <thead><tr style="background:var(--ink);color:var(--paper)">
+      <th style="padding:6px 9px;text-align:left;border:1px solid var(--ink)">ETF（按今日成交排序）</th>
+      <th style="padding:6px 9px;text-align:right;border:1px solid var(--ink)">今日</th>
+      <th style="padding:6px 9px;text-align:right;border:1px solid var(--ink)">昨日</th>
+      <th style="padding:6px 9px;text-align:right;border:1px solid var(--ink)">14日均</th>
+      <th style="padding:6px 9px;text-align:right;border:1px solid var(--ink)">倍数</th>
+      <th style="padding:6px 9px;text-align:left;border:1px solid var(--ink)">判读</th>
+    </tr></thead>
+    <tbody>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">159915 创业板ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">190亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">103亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">143亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.33x</td><td style="padding:5px 9px;border:1px solid var(--line)">温和放量</td></tr>
+      <tr style="background:#fdf3f1"><td style="padding:5px 9px;border:1px solid var(--line)">510300 300ETF华泰</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">159亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">25亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">83亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.92x</td><td style="padding:5px 9px;border:1px solid var(--line)">放量下跌·接飞刀</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">588000 科创50ETF华夏</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">130亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">88亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">115亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.13x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr style="background:#fdf3f1"><td style="padding:5px 9px;border:1px solid var(--line)">588080 科创50ETF易</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">111亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">25亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">49亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">2.25x</td><td style="padding:5px 9px;border:1px solid var(--line)">放量下跌·接飞刀</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">510500 中证500ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">81亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">22亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">55亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.48x</td><td style="padding:5px 9px;border:1px solid var(--line)">温和放量</td></tr>
+      <tr style="background:#fdf3f1"><td style="padding:5px 9px;border:1px solid var(--line)">510310 300ETF易方达</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">75亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">6亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">28亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">2.72x</td><td style="padding:5px 9px;border:1px solid var(--line)">放量下跌·接飞刀</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">512100 中证1000ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">65亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">42亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">74亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.88x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">518880 黄金ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">41亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">50亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">46亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.90x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">510050 上证50ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">39亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">16亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">44亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.89x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">512880 证券ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">15亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">8亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">13亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.15x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">512480 半导体ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">14亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">8亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">12亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.17x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr style="background:#fdf3f1"><td style="padding:5px 9px;border:1px solid var(--line)">512690 酒ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">9亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">5亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">5亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">1.87x</td><td style="padding:5px 9px;border:1px solid var(--line)">明显放量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">512890 红利低波ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">8亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">7亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">9亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.84x</td><td style="padding:5px 9px;border:1px solid var(--line)">平量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">159919 300ETF嘉实</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">8亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">8亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">35亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.22x</td><td style="padding:5px 9px;border:1px solid var(--line)">缩量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">510330 300ETF华夏</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">4亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">5亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">32亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.13x</td><td style="padding:5px 9px;border:1px solid var(--line)">缩量</td></tr>
+      <tr><td style="padding:5px 9px;border:1px solid var(--line)">512200 房地产ETF</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:700">1亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right">1亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;color:var(--soft)">1亿</td><td style="padding:5px 9px;border:1px solid var(--line);text-align:right;font-weight:800">0.52x</td><td style="padding:5px 9px;border:1px solid var(--line)">缩量</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec-title" style="font-size:17px;margin-top:18px">ETF放量全景 · 1.0x均量线，谁在裸泳</h2>
+  <svg viewBox="0 0 1080 500" style="width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px">
+    <text x="230" y="22" font-size="12" font-weight="800" fill="#1f4e79">14日日均成交倍数（1.0x=均量线，1.5x=明显放量）</text>
+    <line x1="480" y1="32" x2="480" y2="472" stroke="#6b6457" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <text x="480" y="492" font-size="10.5" fill="#6b6457" text-anchor="middle">1.0x</text>
+    <line x1="605" y1="32" x2="605" y2="472" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <text x="605" y="492" font-size="10.5" fill="#c0392b" text-anchor="middle">1.5x</text>
+    <text x="1040" y="22" font-size="10.5" fill="#8a8272" text-anchor="end">5x救市门槛在画外 →</text>
+  <text x="218" y="62" font-size="11.5" text-anchor="end" fill="#0d1117">510310 300ETF易方达</text>
+  <rect x="230" y="51" width="679" height="14" rx="3" fill="#c0392b"/>
+  <text x="916" y="62" font-size="11.5" font-weight="800" fill="#c0392b">2.72x</text>
+  <text x="218" y="88" font-size="11.5" text-anchor="end" fill="#0d1117">588080 科创50ETF易</text>
+  <rect x="230" y="77" width="563" height="14" rx="3" fill="#c0392b"/>
+  <text x="800" y="88" font-size="11.5" font-weight="800" fill="#c0392b">2.25x</text>
+  <text x="218" y="114" font-size="11.5" text-anchor="end" fill="#0d1117">510300 300ETF华泰</text>
+  <rect x="230" y="103" width="481" height="14" rx="3" fill="#c0392b"/>
+  <text x="718" y="114" font-size="11.5" font-weight="800" fill="#c0392b">1.92x</text>
+  <text x="218" y="140" font-size="11.5" text-anchor="end" fill="#0d1117">512690 酒ETF</text>
+  <rect x="230" y="129" width="467" height="14" rx="3" fill="#c0392b"/>
+  <text x="704" y="140" font-size="11.5" font-weight="800" fill="#c0392b">1.87x</text>
+  <text x="218" y="166" font-size="11.5" text-anchor="end" fill="#0d1117">510500 中证500ETF</text>
+  <rect x="230" y="155" width="370" height="14" rx="3" fill="#ff7a00"/>
+  <text x="607" y="166" font-size="11.5" font-weight="800" fill="#ff7a00">1.48x</text>
+  <text x="218" y="192" font-size="11.5" text-anchor="end" fill="#0d1117">159915 创业板ETF</text>
+  <rect x="230" y="181" width="334" height="14" rx="3" fill="#ff7a00"/>
+  <text x="571" y="192" font-size="11.5" font-weight="800" fill="#ff7a00">1.33x</text>
+  <text x="218" y="218" font-size="11.5" text-anchor="end" fill="#0d1117">512480 半导体ETF</text>
+  <rect x="230" y="207" width="294" height="14" rx="3" fill="#ff7a00"/>
+  <text x="531" y="218" font-size="11.5" font-weight="800" fill="#ff7a00">1.17x</text>
+  <text x="218" y="244" font-size="11.5" text-anchor="end" fill="#0d1117">512880 证券ETF</text>
+  <rect x="230" y="233" width="286" height="14" rx="3" fill="#ff7a00"/>
+  <text x="523" y="244" font-size="11.5" font-weight="800" fill="#ff7a00">1.15x</text>
+  <text x="218" y="270" font-size="11.5" text-anchor="end" fill="#0d1117">588000 科创50ETF华夏</text>
+  <rect x="230" y="259" width="284" height="14" rx="3" fill="#ff7a00"/>
+  <text x="521" y="270" font-size="11.5" font-weight="800" fill="#ff7a00">1.13x</text>
+  <text x="218" y="296" font-size="11.5" text-anchor="end" fill="#0d1117">518880 黄金ETF</text>
+  <rect x="230" y="285" width="224" height="14" rx="3" fill="#8a8272"/>
+  <text x="461" y="296" font-size="11.5" font-weight="800" fill="#8a8272">0.90x</text>
+  <text x="218" y="322" font-size="11.5" text-anchor="end" fill="#0d1117">510050 上证50ETF</text>
+  <rect x="230" y="311" width="222" height="14" rx="3" fill="#8a8272"/>
+  <text x="459" y="322" font-size="11.5" font-weight="800" fill="#8a8272">0.89x</text>
+  <text x="218" y="348" font-size="11.5" text-anchor="end" fill="#0d1117">512100 中证1000ETF</text>
+  <rect x="230" y="337" width="219" height="14" rx="3" fill="#8a8272"/>
+  <text x="456" y="348" font-size="11.5" font-weight="800" fill="#8a8272">0.88x</text>
+  <text x="218" y="374" font-size="11.5" text-anchor="end" fill="#0d1117">512890 红利低波ETF</text>
+  <rect x="230" y="363" width="209" height="14" rx="3" fill="#8a8272"/>
+  <text x="446" y="374" font-size="11.5" font-weight="800" fill="#8a8272">0.84x</text>
+  <text x="218" y="400" font-size="11.5" text-anchor="end" fill="#0d1117">512200 房地产ETF</text>
+  <rect x="230" y="389" width="129" height="14" rx="3" fill="#8a8272"/>
+  <text x="366" y="400" font-size="11.5" font-weight="800" fill="#8a8272">0.52x</text>
+  <text x="218" y="426" font-size="11.5" text-anchor="end" fill="#0d1117">159919 300ETF嘉实</text>
+  <rect x="230" y="415" width="54" height="14" rx="3" fill="#8a8272"/>
+  <text x="291" y="426" font-size="11.5" font-weight="800" fill="#8a8272">0.22x</text>
+  <text x="218" y="452" font-size="11.5" text-anchor="end" fill="#0d1117">510330 300ETF华夏</text>
+  <rect x="230" y="441" width="34" height="14" rx="3" fill="#8a8272"/>
+  <text x="271" y="452" font-size="11.5" font-weight="800" fill="#8a8272">0.13x</text>
+  </svg>
+
+  <h2 class="sec-title" style="font-size:17px;margin-top:20px">四维验证：今天是不是“国家队行情”</h2>
+  <table class="verify-t">
+    <thead><tr><th style="text-align:left">维度</th><th>救市样本特征</th><th>当日实际</th><th style="width:88px">判定</th></tr></thead>
+    <tbody>
+      <tr><td>① 载体</td><td>300/50等权重宽基爆量</td><td>300四只1.25x·最大ETF 2.72x</td><td style="color:#0a8f5b;font-weight:800">❌ 反向</td></tr>
+      <tr><td>② 结构</td><td>只买权重，中小盘躺平</td><td>300 1.25x vs 成长 1.57x</td><td style="color:#0a8f5b;font-weight:800">❌ 反向</td></tr>
+      <tr><td>③ 时点</td><td>尾盘定点脉冲</td><td>分钟线缺失，无法验证尾盘占比</td><td style="color:#b8860b;font-weight:800">⚠️ 缺失</td></tr>
+      <tr><td>④ 量级</td><td>单日5x起步</td><td>最大 2.72x，16只合计949亿</td><td style="color:#0a8f5b;font-weight:800">❌ 反向</td></tr>
+    </tbody>
+  </table>
+
+  <div class="det-verdict">侦探结论：放量不等于承接，2.72x的300ETF易方达与2.25x的科创50ETF易都在下跌中放量，更像被动接盘；949亿的总量只说明分歧加大，不说明底部已成。</div>
+</div>
+
+
+
+<!-- ⑥ 核心矛盾 -->
+<div class="eyebrow"><span class="num">6</span><span class="label">全天核心矛盾 · 三条看懂</span></div>
+<div class="pre-wrap">
+  <div class="conf-item">🔴 <b>多头说：</b>开发区+4.84%逆势收红，449家上涨、37家涨停，封板率57.8%，局部仍有做多火种。</div>
+  <div class="conf-item">🟢 <b>空头说：</b>4750家下跌、57家跌停，创业板指-4.48%，上涨占比仅8.6%，普跌才是主基调。</div>
+  <div class="conf-item">🔮 <b>关键变量：</b>成交额缺失下的量能能否补上，风险偏好10能否回升，开发区+4.84%的逆势能否扩散。</div>
+</div>
+
+<!-- ⑦ 预判 -->
+<div class="eyebrow"><span class="num">🧭</span><span class="label">下周一预判 · 精简3情景</span></div>
+<div class="pre-wrap">
+  <div class="pre-item"><b>情景A｜震荡偏强（概率35%）</b>→ 情景A｜震荡偏强：上证指数守住3618.689，涨停37家、封板率57.8%，开发区+4.84%带动局部修复。</div>
+  <div class="pre-item"><b>情景B｜分化加剧（概率40%）</b>→ 结构行情延续，涨跌家数差距拉大。<b>最可能</b>。</div>
+  <div class="pre-item"><b>情景C｜共振回调（概率25%）</b>→ 外围或情绪转弱，指数与题材同步降温。</div>
+</div>
+
+<!-- 数据说明 -->
+<div class="disc">
+  <b>📌 口径：</b>指数为 2026.12.4 收盘：上证指数 -1.24% 报 3618.689；深证成指 -3.03% 报 10701.06；创业板指 -4.48% 报 2354.088；科创50 -1.60% 报 1361.084；两市成交 —（环比缺失）；涨跌家数 449/4750（8.6%）、涨停 37/炸板 27/跌停 57、封板率 57.8%、最高 3 板。<br>  <b>📌 温度计：</b>按 scoring-v4 锚点复算，输入见 scores.json；market_heat=50；money_effect=33；discussion=50；fear_greed=63；risk_appetite=10。<br>  <b>📌 ETF口径：</b>今日成交 ÷ 近14日日均成交（ETF 日K口径）；分钟级尾盘占比缺失。<br>  <b>📌 L1-L5 与韭菜浓度：</b>本期未完成每板块≥15条股吧/雪球样本采集，分布为结构估算（按 v4.0 降级），不作为情绪结论；韭菜浓度=L1+L2。<br>  <b>📌 文案：</b>规则引擎稿（LLM 启用时自动改写叙事字段）。<br>  <b>📌 免责：</b>本报告为娱乐化的市场情绪观察，不构成任何投资建议；市场有风险，吃瓜需理性。</div>
+
+<div class="degraded-note"><b>⚠️ 本期数据降级：</b>EM 失败，回退新浪（可能缺成交额）；EM 失败，回退新浪（可能缺成交额）；EM 失败，回退新浪（可能缺成交额）；EM 失败，回退新浪（可能缺成交额）；历史涨停数缺口 19 天，超限量未回补；验证点对答案：首期无上一期结构化数据，未生成；尾盘时间轴：分钟级数据源缺失；主力资金双栏：板块资金流数据源缺失；L1-L5 分布：软数据采集缺失，为结构估算</div>
+
+<div class="footer">
+  🍉 <b>韭菜指数</b> · 2026.12.4 全天（多空拉锯·涨停37家·开发区最强） · 编制：估值工坊<br>
+  数据来源：新浪行情 + 东财涨停池 + 乐咕涨跌家数 + ETF日K · ⚠️ 仅为散户情绪观察，不构成投资建议
+</div>
+
+</div>
+</body>
+</html>

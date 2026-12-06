@@ -1,0 +1,50 @@
+{
+ "mode": "replay",
+ "as_of": "2026-12-04",
+ "fetched_at": "2026-12-06T17:45:41",
+ "sources": {
+  "idx": "em",
+  "breadth": "legu",
+  "pools": "em",
+  "boards": "sina",
+  "etfs": "sina"
+ },
+ "degraded": [
+  {
+   "dataset": "idx.上证指数",
+   "reason": "EM 失败，回退新浪（可能缺成交额）"
+  },
+  {
+   "dataset": "idx.深证成指",
+   "reason": "EM 失败，回退新浪（可能缺成交额）"
+  },
+  {
+   "dataset": "idx.创业板指",
+   "reason": "EM 失败，回退新浪（可能缺成交额）"
+  },
+  {
+   "dataset": "idx.科创50",
+   "reason": "EM 失败，回退新浪（可能缺成交额）"
+  },
+  {
+   "dataset": "zt_hist",
+   "reason": "历史涨停数缺口 19 天，超限量未回补"
+  }
+ ],
+ "etf_groups": {
+  "attack": {
+   "512000": "券商ETF",
+   "512480": "半导体ETF",
+   "512660": "军工ETF",
+   "512400": "有色ETF"
+  },
+  "defense": {
+   "512800": "银行ETF",
+   "512690": "酒ETF",
+   "159611": "电力ETF",
+   "510880": "红利ETF"
+  }
+ },
+ "cache_hit": true,
+ "source_dir": "C:\\Users\\user\\Documents\\ValuationOS\\backend\\data\\cache\\leek\\2026-12-04"
+}
