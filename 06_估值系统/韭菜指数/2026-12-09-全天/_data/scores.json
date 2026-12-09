@@ -1,0 +1,77 @@
+[
+ {
+  "key": "market_heat",
+  "name": "市场热度",
+  "score": 42,
+  "color": "#2e9c82",
+  "label": "偏冷",
+  "inputs": {
+   "amount_today": 974344150000.0,
+   "amount_avg20": 1087894892000.0,
+   "volume_ratio_pct": 89.6,
+   "up_ratio": 0.1935
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "discussion",
+  "name": "讨论热度",
+  "score": 49,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {
+   "amount_today": 974344150000.0,
+   "amount_prev": 1044723267000.0,
+   "chg_pct": -6.7
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "money_effect",
+  "name": "赚钱效应",
+  "score": 30,
+  "color": "#2e9c82",
+  "label": "偏冷",
+  "inputs": {
+   "up_ratio": 0.1935,
+   "zt_count": 53,
+   "zt_mean20": 89.33,
+   "zt_multiple": 0.59,
+   "max_board": 5
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "fear_greed",
+  "name": "恐贪情绪",
+  "score": 82,
+  "color": "#ff7a00",
+  "label": "温暖",
+  "inputs": {
+   "zt_count": 53,
+   "zb_count": 21,
+   "seal_rate_pct": 71.6,
+   "blast_rate_pct": 28.4,
+   "max_board": 5
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "risk_appetite",
+  "name": "风险偏好",
+  "score": 53,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {
+   "attack_avg_pct": -0.52675,
+   "defense_avg_pct": -0.434,
+   "diff_pct": -0.09
+  },
+  "degraded": false,
+  "note": "组口径：行业ETF代理"
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "mode": "replay",
+ "as_of": "2026-12-09",
+ "fetched_at": "2026-12-09T22:38:01",
+ "sources": {
+  "idx": "tencent(amount-patch)",
+  "breadth": "legu",
+  "pools": "em",
+  "boards": "sina",
+  "etfs": "sina"
+ },
+ "degraded": [
+  {
+   "dataset": "idx",
+   "reason": "EM 指数接口限流，成交额改用腾讯日线补齐（千元→元已校准）"
+  }
+ ],
+ "etf_groups": {
+  "attack": {
+   "512000": "券商ETF",
+   "512480": "半导体ETF",
+   "512660": "军工ETF",
+   "512400": "有色ETF"
+  },
+  "defense": {
+   "512800": "银行ETF",
+   "512690": "酒ETF",
+   "159611": "电力ETF",
+   "510880": "红利ETF"
+  }
+ },
+ "cache_hit": true,
+ "source_dir": "C:\\Users\\user\\Documents\\ValuationOS\\backend\\data\\cache\\leek\\2026-12-09"
+}

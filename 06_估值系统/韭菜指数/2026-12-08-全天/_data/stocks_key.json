@@ -1,0 +1,130 @@
+{
+ "sh603893": {
+  "name": "瑞芯微",
+  "price": 243.06,
+  "pct": 10.001811027526855,
+  "high": null,
+  "low": null,
+  "amount": 39.78
+ },
+ "sz002268": {
+  "name": "电科网安",
+  "price": 20.46,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 31.27
+ },
+ "sz002086": {
+  "name": "东方海洋",
+  "price": 5.84,
+  "pct": 9.98116683959961,
+  "high": null,
+  "low": null,
+  "amount": 29.94
+ },
+ "sz002131": {
+  "name": "利欧股份",
+  "price": 4.64,
+  "pct": 9.952607154846191,
+  "high": null,
+  "low": null,
+  "amount": 20.88
+ },
+ "sh600418": {
+  "name": "江淮汽车",
+  "price": 19.14,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 20.5
+ },
+ "sz002164": {
+  "name": "宁波东力",
+  "price": 25.08,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 20.27
+ },
+ "sz002708": {
+  "name": "光洋股份",
+  "price": 29.61,
+  "pct": 9.992570877075195,
+  "high": null,
+  "low": null,
+  "amount": 18.41
+ },
+ "sh600664": {
+  "name": "哈药股份",
+  "price": 5.14,
+  "pct": 10.064239501953125,
+  "high": null,
+  "low": null,
+  "amount": 18.38
+ },
+ "sh600879": {
+  "name": "航天电子",
+  "price": 12.19,
+  "pct": 10.018051147460938,
+  "high": null,
+  "low": null,
+  "amount": 15.56
+ },
+ "sh603466": {
+  "name": "风语筑",
+  "price": 15.95,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 14.36
+ },
+ "sz000547": {
+  "name": "航天发展",
+  "price": 11.33,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 13.16
+ },
+ "sz000678": {
+  "name": "襄阳轴承",
+  "price": 17.47,
+  "pct": 10.012594223022461,
+  "high": null,
+  "low": null,
+  "amount": 12.62
+ },
+ "sz000506": {
+  "name": "招金黄金",
+  "price": 14.64,
+  "pct": 9.992486953735352,
+  "high": null,
+  "low": null,
+  "amount": 12.2
+ },
+ "sh601579": {
+  "name": "会稽山",
+  "price": 24.22,
+  "pct": 9.990917205810547,
+  "high": null,
+  "low": null,
+  "amount": 12.14
+ },
+ "sz002149": {
+  "name": "西部材料",
+  "price": 30.8,
+  "pct": 10.0,
+  "high": null,
+  "low": null,
+  "amount": 11.92
+ },
+ "sz002272": {
+  "name": "川润股份",
+  "price": 14.33,
+  "pct": 9.97697639465332,
+  "high": null,
+  "low": null,
+  "amount": 10.76
+ }
+}

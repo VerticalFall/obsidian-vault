@@ -1,0 +1,68 @@
+[
+ {
+  "key": "market_heat",
+  "name": "市场热度",
+  "score": 50,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {},
+  "degraded": true,
+  "note": "成交额缺失"
+ },
+ {
+  "key": "discussion",
+  "name": "讨论热度",
+  "score": 50,
+  "color": "#c8a415",
+  "label": "中性",
+  "inputs": {},
+  "degraded": true,
+  "note": "成交额缺失"
+ },
+ {
+  "key": "money_effect",
+  "name": "赚钱效应",
+  "score": 83,
+  "color": "#ff7a00",
+  "label": "温暖",
+  "inputs": {
+   "up_ratio": 0.941,
+   "zt_count": 108,
+   "zt_mean20": 91.47,
+   "zt_multiple": 1.18,
+   "max_board": 4
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "fear_greed",
+  "name": "恐贪情绪",
+  "score": 81,
+  "color": "#ff7a00",
+  "label": "温暖",
+  "inputs": {
+   "zt_count": 108,
+   "zb_count": 25,
+   "seal_rate_pct": 81.2,
+   "blast_rate_pct": 18.8,
+   "max_board": 4
+  },
+  "degraded": false,
+  "note": ""
+ },
+ {
+  "key": "risk_appetite",
+  "name": "风险偏好",
+  "score": 100,
+  "color": "#c0392b",
+  "label": "过热",
+  "inputs": {
+   "attack_avg_pct": 3.09375,
+   "defense_avg_pct": -0.224,
+   "diff_pct": 3.32
+  },
+  "degraded": false,
+  "note": "组口径：行业ETF代理"
+ }
+]
